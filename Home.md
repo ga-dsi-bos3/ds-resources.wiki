@@ -2,6 +2,8 @@ Welcome to the ds-resources wiki! This wiki provides a reference guide to the su
 
 ***
 
+[[Data Analysis Roadmap|roadmap]]
+
 Topics
 * [[Exploratory Data Analysis (EDA)|eda]]
 * [[Data Cleaning|data_cleaning]]
